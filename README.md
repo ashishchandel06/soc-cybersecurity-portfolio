@@ -16,3 +16,8 @@
 - **Master PDF (Google Drive):** https://drive.google.com/file/d/1vXrx01aVX2VeNDvYEMuDQn8lFKOZS-qU/view?usp=sharing
 - **GitHub Repository:** https://github.com/ashishchandel06/soc-cybersecurity-portfolio
 
+
+## Submission Links
+- **Master PDF (Google Drive):** https://drive.google.com/file/d/1vXrx01aVX2VeNDvYEMuDQn8lFKOZS-qU/view?usp=sharing
+- **GitHub Repository:** https://github.com/ashishchandel06/soc-cybersecurity-portfolio
+
