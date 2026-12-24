@@ -11,3 +11,8 @@
 - `04_HTB_Brutus/` — `auth.log` + `wtmp` (`utmp.py`), SHA-512 hash, `65.2.161.68` vs `203.101.190.9`, `01_wtmp_output.png`.
 - `05_SIEM_Dashboard/` — `Report/dashboard_spec.md`, `exports/dashboard_export.ndjson`, `Screenshots/01_dashboard_layout_vscode.png`.
 - `06_APT_Simulation/` — `Report/apt_simulation_report.md`, `rules/apt_sigma_rule.yml`, `rules/apt_yara_rule.yar`, `intel/iocs.json`, `Screenshots/01_apt_workspace_vscode.png`.
+
+## Submission Links
+- **Master PDF (Google Drive):** https://drive.google.com/file/d/1vXrx01aVX2VeNDvYEMuDQn8lFKOZS-qU/view?usp=sharing
+- **GitHub Repository:** https://github.com/ashishchandel06/soc-cybersecurity-portfolio
+
