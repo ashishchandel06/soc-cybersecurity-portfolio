@@ -1,0 +1,35 @@
+{
+    "name": "SOC - Suspected DNS Tunnelling",
+    "rule_id": "soc-elk-dns-tunnel-002",
+    "risk_score": 70,
+    "severity": "high",
+    "type": "query",
+    "query": "dns.question.name:* and (dns.question.type:(\"TXT\" OR \"NULL\" OR \"CNAME\") or event.code:\"25000\")",
+    "language": "kuery",
+    "index": [
+        "packetbeat-*",
+        "filebeat-*",
+        "zeek-*",
+        "logs-*"
+    ],
+    "interval": "5m",
+    "from": "now-6m",
+    "threat": [
+        {
+            "framework": "MITRE ATT&CK",
+            "tactic": {
+                "id": "TA0011",
+                "name": "Command and Control"
+            },
+            "technique": {
+                "id": "T1071",
+                "name": "Application Layer Protocol",
+                "subtechnique": {
+                    "id": "T1071.004",
+                    "name": "DNS"
+                }
+            }
+        }
+    ],
+    "notes": "Pair with an Ingest/Transform script or Kibana lens to flag subdomain length > 45 chars or high query volume per etld+1."
+}

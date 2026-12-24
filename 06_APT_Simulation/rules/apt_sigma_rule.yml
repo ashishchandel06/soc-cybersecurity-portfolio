@@ -1,0 +1,17 @@
+title: Suspicious Script Execution and Privilege Activity
+status: experimental
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    Image|endswith:
+      - '\powershell.exe'
+      - '\pwsh.exe'
+    CommandLine|contains:
+      - '-enc'
+      - 'FromBase64String'
+      - 'DownloadString'
+  condition: selection
+level: high
+

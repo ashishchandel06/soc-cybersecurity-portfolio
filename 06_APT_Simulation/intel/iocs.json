@@ -1,0 +1,9 @@
+{
+  "campaign": "apt_simulation_lab",
+  "indicators": [
+    { "type": "ip", "value": "65.2.161.68", "context": "brutus_ssh_activity" },
+    { "type": "user", "value": "cyberjunkie", "context": "persistence_review" },
+    { "type": "domain", "value": "macwinlogistics.in", "context": "hawkeye_exfil_reference" }
+  ],
+  "tactics": ["Initial Access", "Execution", "Persistence"]
+}
